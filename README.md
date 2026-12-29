@@ -36,13 +36,13 @@ To run **Grilli** locally, run this command on your git bash:
 Linux and macOS:
 
 ```bash
-sudo git clone https://github.com/codewithsadee/grilli.git
+https://github.com/hasun-max/grilli-1.git
 ```
 
 Windows:
 
 ```bash
-git clone https://github.com/codewithsadee/grilli.git
+https://github.com/hasun-max/grilli-1.git
 ```
 
 ### Contact
